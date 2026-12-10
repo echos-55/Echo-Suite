@@ -1,0 +1,26 @@
+﻿Echo Suite – Nutzungsbedingungen
+Copyright (c) 2026 Echo. Alle Rechte vorbehalten.
+Gilt für Echo Stream Kit, Echo Thumbnails, Echo Squad und alle weiteren Echo-Programme.
+
+1. Nutzung
+   Du darfst die Programme kostenlos herunterladen, installieren und privat wie auch
+   für deinen eigenen Stream, Kanal oder dein Team verwenden. Mit Echo erstellte
+   Inhalte (Overlays, Thumbnails, Pläne) gehören dir.
+
+2. Nicht erlaubt
+   - Die Software zu verkaufen, zu vermieten oder als eigene auszugeben.
+   - Die Software verändert oder in anderen Paketen weiterzuverbreiten
+     (bitte stattdessen auf die offizielle Download-Seite verlinken).
+   - Die Software zu dekompilieren, zu disassemblieren oder anderweitig
+     zurückzuentwickeln, soweit dies gesetzlich nicht ausdrücklich erlaubt ist.
+   - Logo und Namen „Echo“ für eigene Produkte zu verwenden.
+
+3. Dienste anderer Anbieter
+   Twitch- und Discord-Funktionen nutzen die offiziellen Schnittstellen dieser Dienste.
+   Es gelten zusätzlich deren Nutzungsbedingungen. Zugangsdaten und Webhook-Adressen
+   bleiben ausschließlich auf deinem PC gespeichert.
+
+4. Keine Gewährleistung
+   Die Software wird „wie sie ist“ bereitgestellt, ohne Gewährleistung jeglicher Art.
+   Soweit gesetzlich zulässig, wird keine Haftung für Schäden übernommen, die durch
+   die Nutzung der Software entstehen.
